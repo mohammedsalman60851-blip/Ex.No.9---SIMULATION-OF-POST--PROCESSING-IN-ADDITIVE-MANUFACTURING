@@ -1,6 +1,6 @@
 # Ex.No. 7 - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 3/12/2026
+### DATE: 06/12/2026
 
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
@@ -48,8 +48,8 @@
 ## Output:
 <img width="1916" height="1003" alt="Screenshot 2026-03-12 185610" src="https://github.com/user-attachments/assets/324a3238-2dde-4068-8471-4fd31761c611" />
 
-### Name:Rajalakshmi V
-### Register Number:212225040327
+### Name: Mohammed salman J
+### Register Number:212225040250
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
